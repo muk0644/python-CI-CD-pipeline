@@ -2,6 +2,8 @@
 
 This is a **Python application** with **automated CI/CD** using GitHub Actions that demonstrates modern DevOps practices.
 
+**Note:** This project is for learning purposes only. It demonstrates CI/CD concepts and GitHub Actions workflows. This was part of my learning process and journey in understanding DevOps practices.
+
 ## 📁 Project Files
 
 ```
